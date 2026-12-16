@@ -43,7 +43,7 @@ function copyAssetsPlugin() {
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/andvch/', // Use absolute repository path for GitHub Pages
+  base: '/', // Custom domain serves the site from the root
   plugins: [copyAssetsPlugin()],
   build: {
     cssMinify: 'esbuild', // Prevent Lightning CSS from stripping unprefixed backdrop-filter properties
